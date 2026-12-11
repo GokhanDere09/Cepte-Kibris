@@ -1,0 +1,72 @@
+body{
+ margin: 0;
+}
+.header{
+    background-color: blue;
+    height: 70px;
+}
+.headerdüzen{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 auto;
+    padding-left: 20px;
+    padding-right: 20px;
+    background-color: blueviolet;
+    max-width: 1200px;
+    height: 70px;
+    gap: 10px;
+}
+.logo{
+    margin: 0;
+    background-color: aliceblue;
+    width: 150px;
+    height: 70px;
+}
+.arama{
+    margin: 0;
+    flex: 1;
+    height: 40px;
+    min-width: 0;
+}
+.aramaform {
+    display: flex;
+    width: 520px;
+    height: 40px;
+}
+.aramaform button {
+    width: 60px;
+}
+
+.giriskayıtilan {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.giriskayıtilan a {
+    text-decoration: none;
+    color: #333;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.giriskayıtilan a:hover {
+    color: #b38b24;
+    text-decoration: underline;
+}
+
+.giriskayıtilan .ilanbuton {
+    background-color: #D4AF37;
+    color: #ffffff;
+    padding: 12px 18px;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.giriskayıtilan .ilanbuton:hover {
+    background-color: #b38b24;
+    color: white;
+    text-decoration: none;
+}

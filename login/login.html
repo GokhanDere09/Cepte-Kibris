@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <div class="giris">
+        <form id="girisform">
+            <h2>Giriş yap</h2>
+            <div class="inputbaslik">
+                <label>E-posta</label><br>
+                <input type="email" id="girisAd">
+                <small id="epostaHata" class="hata"></small>
+            </div>
+            <div class="inputbaslik">
+                <label>Şifre</label><br>
+                <div class="sifrekutu">
+                    <input type="password" id="girisSifre">
+                    <button type="button" id="sifreGoster">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round">
+                            <path d="M2 12C5 7 8.5 5 12 5s7 2 10 7c-3 5-6.5 7-10 7S5 17 2 12Z" />
+                            <circle cx="12" cy="12" r="3" />
+                            <line id="cizgi" x1="4" y1="20" x2="20" y2="4" style="display: none" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+            <button type="button" id="girisBtn">E-Posta ile giriş yap</button>
+            <p>Hesabınız yok mu?</p>
+            <button type="button" id="hesapAc">Hesap Aç</button>
+        </form>
+
+        <form id="kayitform">
+            <h2>Kayıt ol</h2>
+            <div class="inputbaslik">
+                <label>E-posta</label><br>
+                <input type="email" id="kayitEposta">
+                <small id="kayitHata" class="hata"></small>
+            </div>
+            <div class="inputbaslik">
+                <label>Ad</label><br>
+                <input type="text" id="kayitAd">
+            </div>
+            <div class="inputbaslik">
+                <label>Soyad</label><br>
+                <input type="text" id="kayitSoyad">
+            </div>
+            <div class="inputbaslik">
+                <label>Şifre belirleyin</label><br>
+                <div class="sifrekutu">
+                    <input type="password" id="kayitSifre">
+                    <button type="button" id="goz">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round">
+                            <path d="M2 12C5 7 8.5 5 12 5s7 2 10 7c-3 5-6.5 7-10 7S5 17 2 12Z" />
+                            <circle cx="12" cy="12" r="3" />
+                            <line class="cizgi" x1="4" y1="20" x2="20" y2="4" style="display: none" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+            <div class="inputbaslik">
+                <label>Şifreyi tekrar girin</label><br>
+                <div class="sifrekutu">
+                    <input type="password" id="kayitSifre2">
+                    <button type="button" id="goz2">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round">
+                            <path d="M2 12C5 7 8.5 5 12 5s7 2 10 7c-3 5-6.5 7-10 7S5 17 2 12Z" />
+                            <circle cx="12" cy="12" r="3" />
+                            <line class="cizgi" x1="4" y1="20" x2="20" y2="4" style="display: none" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+            <button type="button" id="kaydet">Kayıt Ol</button>
+            <p>Hesabınız var mı?</p>
+            <button type="button" id="girisDon">Giriş Yap</button>
+        </form>
+    </div>
+    <script src="login.js"></script>
+</body>
+</html>

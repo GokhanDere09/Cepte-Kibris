@@ -1,17 +1,72 @@
+body{
+    background-color: #f5f7fa;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    font-size: 14px;
+}
 .container{
     display: flex;
-    margin: 0 auto;
-    background-color: rgb(23, 189, 51);
-    width: 1240px;
+    align-items: flex-start; /* kutular birbirine göre uzamasın */
+    margin: 140px auto;
+    max-width: 1200px;
     height: auto;
-    border: 1px solid black;
+    gap: 20px;
 }
 .filtrecontainer{
-    background-color: dodgerblue;
-
+    width: 260px;
+    background-color: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    flex-shrink: 0;
+    overflow: hidden;   /* resim köşelerden taşmasın */
 }
 .vitrincontainer{
-    background-color: chocolate;
+    background-color: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    overflow: hidden;
+    margin-left: 20px;
     width: 100%;
-
+    flex: 1;
+    padding: 16px;
+}
+.filtrecontainer a {
+    text-decoration: none;
+    display: block;
+    padding: 4px 16px;
+    color: #1f2937;
+}
+.filtrecontainer a:hover {
+    background-color: #f3f4f6;
+}
+.filtrecontainer ul {
+    list-style: none;
+    margin: 0;
+    padding: 0; 
+}
+.filtrecontainer ul ul a {
+    padding-left: 28px;       /* alt kategoriler */
+    color: #6b7280;
+}
+.filtrecontainer .border {
+    padding: 10px 0;
+    border-bottom: 1px solid #e5e7eb;
+}
+.sınıf{
+    font-weight: bold;
+}
+ul {
+    list-style: none;
+}
+.filtrecontainer a.sınıf {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.filtrecontainer a.sınıf svg {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;   /* uzun yazıda ikon ezilmesin */
+    color: #0284c7;
 }

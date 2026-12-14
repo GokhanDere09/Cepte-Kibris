@@ -1,57 +1,101 @@
 body{
- margin: 0;
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f5f7fa;
 }
 .header{
-    background-color: blue;
-    height: 70px;
+    background-color: #112b47;
 }
 .headerdüzen{
     display: flex;
     align-items: center;
     justify-content: space-between;
     margin: 0 auto;
-    padding-right: 20px;
-    background-color: blueviolet;
-    max-width: 1200px;
-    height: 70px;
-    gap: 10px;
+    max-width: 1210px;
+    height: 76px;
+    box-sizing: border-box;
 }
 .logo{
-    margin: 0;
-    width: 100px;
-    height: 70px;
+    width: 180px;
+    height: 68px;
+    flex-shrink: 0;
+    
 }
 .logo img {
-  width: 100%;
-  height: 100%;
-  display: block;
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: left center;
+}
+.ikon {
+    width: 17px;
+    height: 17px;
+    flex-shrink: 0;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
 }
 .arama{
     margin: 0;
     flex: 1;
-    height: 40px;
     min-width: 0;
+    border: none;
+    outline: none;
+    font: inherit;
+    font-size: 14px;
 }
 .aramaform {
     display: flex;
-    width: 520px;
+    align-items: center;
+     gap: 8px;
+    flex: 1;
+    min-width: 0;
+    max-width: 650px;
     height: 40px;
+    padding: 0 5px 0 12px;
+    background-color: white;
+    border-radius: 8px;
+}
+.arama-ikon {
+    color: #6b7280;
 }
 .aramaform button {
-    width: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    height: 30px;
+    padding: 0 14px;
+    border: none;
+    border-radius: 6px;
+    background-color: #f5a921;
+    color: #112b47;
+    font: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
 }
-
+.aramaform button:hover {
+    background-color: #e09612;
+}
 .giriskayıtilan {
     display: flex;
     align-items: center;
-    gap: 25px;
+    gap: 23px;
+    white-space: nowrap;
 }
 
 .giriskayıtilan a {
+    display: flex;
+    align-items: center;
     text-decoration: none;
-    color: #333;
-    font-size: 15px;
+    color: white;
+    font-size: 14px;
     font-weight: 500;
+    transition: 0.2s;
 }
 
 .giriskayıtilan a:hover {
@@ -60,16 +104,15 @@ body{
 }
 
 .giriskayıtilan .ilanbuton {
-    background-color: #D4AF37;
-    color: #ffffff;
-    padding: 12px 18px;
+    background-color: #f5a921;
+    padding: 8px 16px;
     border-radius: 6px;
     font-weight: 600;
     transition: 0.2s;
 }
 
 .giriskayıtilan .ilanbuton:hover {
-    background-color: #b38b24;
+    background-color: #e09612;
     color: white;
     text-decoration: none;
 }

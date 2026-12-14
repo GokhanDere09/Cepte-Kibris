@@ -103,3 +103,16 @@ ul {
   display: block;
   object-fit: cover;
 }
+.vitrinacıklama{
+    margin: 0;
+}
+.fiyat{
+    margin: 15px 0 0 0;
+    padding-left: 5px;
+    font-size: medium;
+}
+.aciklama{
+    margin: 0;
+    flex-wrap: wrap;
+    overflow-wrap: anywhere;
+}

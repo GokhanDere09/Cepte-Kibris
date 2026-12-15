@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="tr">
 
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Document</title>
   <link rel="stylesheet" href="components/header.css">
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
@@ -15,7 +15,7 @@
     <div class="filtrecontainer">
       <ul class="border">
         <li>
-          <a href="#" class="sınıf"><i data-lucide="house"></i> Emlak</a>
+          <a href="ilan/ilan.html?kategori=emlak" class="sınıf"><i data-lucide="house"></i> Emlak</a> <!--?=parameter start and kategori=emlak -> key value-->
           <ul>
             <li><a href="#">Konut</a></li>
             <li><a href="#">İş Yeri</a></li>
@@ -25,7 +25,7 @@
       </ul>
       <ul class="border">
         <li>
-          <a href="#" class="sınıf"><i data-lucide="car"></i> Vasıta</a>
+          <a href="ilan/ilan.html?kategori=otomativ" class="sınıf"><i data-lucide="car"></i> Vasıta</a>
           <ul>
             <li><a href="#">Otomobil</a> </li>
             <li><a href="#">Arazi, SUV & Pickup</a></li>
@@ -39,7 +39,7 @@
       </ul>
       <ul class="border">
         <li>
-          <a href="#" class="sınıf"><i data-lucide="shopping-bag"></i> İkinci El ve Sıfır Alışveriş</a>
+          <a href="ilan/ilan.html?kategori=ikinciel" class="sınıf"><i data-lucide="shopping-bag"></i> İkinci El ve Sıfır Alışveriş</a>
           <ul>
             <li><a href="#">Bilgisayar</a></li>
             <li><a href="#">Cep Telefonu</a></li>
@@ -89,7 +89,7 @@
     </div>
   </div>
   
-  <script src="components/components.js"></script>
+<script src="components/components.js"></script>
 <script src="https://unpkg.com/lucide@latest"></script>
 <script>
   lucide.createIcons();

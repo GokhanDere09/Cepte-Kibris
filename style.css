@@ -11,6 +11,9 @@ body{
     height: auto;
     gap: 20px;
 }
+#ilan{
+    margin: 0 auto;
+}
 .filtrecontainer{
     width: 260px;
     background-color: white;
@@ -65,7 +68,6 @@ ul {
     border-radius: 8px;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
     overflow: hidden;
-    margin-left: 20px;
     width: 100%;
     flex: 1;
     padding: 16px;

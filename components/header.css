@@ -27,6 +27,7 @@ body{
     height: 100%;
     object-fit: contain;
     object-position: left center;
+    padding-left: 6px;
 }
 .ikon {
     width: 17px;

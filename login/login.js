@@ -7,6 +7,7 @@ let goster = document.getElementById("sifreGoster");
 let kayitgoster = document.getElementById("goz");
 let kayitgoster2 = document.getElementById("goz2");
 let eposta = document.getElementById("girisAd");
+let kayitmail = document.getElementById("kayitEposta");
 let desen = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 let hata = document.getElementById("epostaHata");
 
@@ -40,13 +41,13 @@ kayitgoster.onclick = function () {
     let gizli = kayitsifre.type === "password";
 
     kayitsifre.type = gizli ? "text" : "password";
-    cizgi.style.display = gizli ? "block" : "none";
+    kayitgoster.querySelector(".cizgi").style.display = gizli ? "block" : "none";
 }
 kayitgoster2.onclick = function () {
     let gizli = kayitsifre2.type === "password";
 
     kayitsifre2.type = gizli ? "text" : "password";
-    cizgi.style.display = gizli ? "block" : "none";
+    kayitgoster2.querySelector(".cizgi").style.display = gizli ? "block" : "none";
 }
 
 document.getElementById("girisBtn").onclick = function () {
@@ -60,12 +61,12 @@ document.getElementById("girisBtn").onclick = function () {
     // buradan sonrası giriş işlemi
 }
 document.getElementById("kaydet").onclick = function () {
-    if (!desen.test(eposta.value)) {
+    if (!desen.test(kayitmail.value)) {
         kayitHata.textContent = "Geçerli bir e-posta girin.";
         return;
     }
 
-    kayithata.textContent = ""; // doğruysa eski hatayı sil
+    kayitHata.textContent = ""; // doğruysa eski hatayı sil
 
     // buradan sonrası kayıt işlemi
 }

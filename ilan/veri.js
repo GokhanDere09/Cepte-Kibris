@@ -54,7 +54,7 @@ veriler = [
     id: 2001, category: "emlak", status: "active", city: "Girne", daysAgo: 0, views: 302, hue: 168,
     title: "Alsancak'ta deniz manzaralı 2+1 daire, ortak havuz",
     price: 92000, currency: "GBP",
-    details: { deal: "satilik", type: "Daire", rooms: "2+1", m2: 95, floor: 2, age: 3, deed: "esdeger", furnished: true },
+    details: { deal: "satilik", type: "İş Yeri", rooms: "2+1", m2: 95, floor: 2, age: 3, deed: "esdeger", furnished: true },
     description: "Denize 600 m, site içinde ortak havuz ve otopark. Tam eşyalı, hemen taşınmaya hazır. KDV ve trafo ödenmiştir.",
     seller: { name: "Akdeniz Emlak", phone: "+90 542 888 14 60", since: "2019" }
   },

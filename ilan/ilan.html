@@ -16,20 +16,20 @@
         <div class="filtrecontainer">
             <ul class="border" id="emlak">
                 <li>
-                    <a href="#" class="sınıf"><i data-lucide="house"></i> Emlak</a>
+                    <p class="sınıf"><i data-lucide="house"></i> Emlak</p>
                     <ul>
-                        <li><a href="#">Konut</a></li>
-                        <li><a href="#">İş Yeri</a></li>
-                        <li><a href="#">Arsa</a></li>
+                        <li><a href="ilan.html?kategori=emlak&alt=Daire">Konut</a></li>
+                        <li><a href="ilan.html?kategori=emlak&alt=İş Yeri">İş Yeri</a></li>
+                        <li><a href="ilan.html?kategori=emlak&alt=Arsa">Arsa</a></li>
                     </ul>
                 </li>
             </ul>
-            <ul class="border" id="otomativ">
+            <ul class="border" id="otomotiv">
                 <li>
-                    <a href="#" class="sınıf"><i data-lucide="car"></i> Vasıta</a>
+                    <p class="sınıf"><i data-lucide="car"></i> Vasıta</p>
                     <ul>
-                        <li><a href="#">Otomobil</a> </li>
-                        <li><a href="#">Arazi, SUV & Pickup</a></li>
+                        <li><a href="ilan.html?kategori=otomotiv&alt=Otomobil">Otomobil</a></li>
+                        <li><a href="ilan.html?kategori=otomotiv&alt=Arazi / SUV">Arazi, SUV & Pickup</a></li>
                         <li><a href="#">Elektrikli Araçlar</a></li>
                         <li><a href="#">Motosiklet</a></li>
                         <li><a href="#">Minivan & Panelvan</a></li>
@@ -40,7 +40,7 @@
             </ul>
             <ul class="border" id="ikinciel">
                 <li>
-                    <a href="#" class="sınıf"><i data-lucide="shopping-bag"></i> İkinci El ve Sıfır Alışveriş</a>
+                    <p class="sınıf"><i data-lucide="shopping-bag"></i> İkinci El ve Sıfır Alışveriş</p>
                     <ul>
                         <li><a href="#">Bilgisayar</a></li>
                         <li><a href="#">Cep Telefonu</a></li>
@@ -58,6 +58,7 @@
         </div>
         <div class="ilanlar">
             <h3>ilanlar</h3>
+            <div id="alt"></div>
             <ul class="ilanliste" id="liste"></ul>
         </div>
         <script src="https://unpkg.com/lucide@latest"></script>

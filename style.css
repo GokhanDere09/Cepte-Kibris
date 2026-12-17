@@ -51,12 +51,12 @@ body{
 ul {
     list-style: none;
 }
-.filtrecontainer a.sınıf {
+.filtrecontainer a.sınıf , p.sınıf {
     display: flex;
     align-items: center;
     gap: 8px;
 }
-.filtrecontainer a.sınıf svg {
+.filtrecontainer a.sınıf svg ,p.sınıf svg{
     width: 18px;
     height: 18px;
     flex-shrink: 0;   /* uzun yazıda ikon ezilmesin */
